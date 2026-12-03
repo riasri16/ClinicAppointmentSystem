@@ -8,7 +8,21 @@ A full-stack web application designed to simplify clinic appointment management.
 
 - **Frontend:** [Clinic Appointment Scheduling System](https://clinic-appointment-system-7n0efw85g-riya-srivastava-s-projects.vercel.app/)
 - **Backend API:** [Render Backend](https://clinic-appointment-backend-dakw.onrender.com/)
+## 🔑 Demo Login Credentials
 
+The following demo accounts are available for evaluating the application.
+
+| Role | Email | Password |
+|---|---|---|
+| Frontdesk | `frontdesk@test.com` | `Test@12345` |
+| Provider | `provider@test.com` | `Test@12345` |
+
+### How to Login
+1. Open the [Clinic Appointment Scheduling System](https://clinic-appointment-system-7n0efw85g-riya-srivastava-s-projects.vercel.app/).
+2. Enter the credentials for either Frontdesk or Provider.
+3. Click Login to access the respective dashboard.
+
+**Note:** These accounts are provided for demonstration and project evaluation purposes.
 ## 🚀 Features
 
 ### Authentication & Role-Based Access
