@@ -1,16 +1,15 @@
-# ClinicAppointmentSystem
-
 # Clinic Appointment Scheduling System
 
 A full-stack web application designed to simplify clinic appointment management. It provides separate dashboards for Frontdesk and Providers, appointment booking, slot management, patient visit notes, and appointment status tracking.
 
 ## 🌐 Live Demo
 
-- **Frontend:** [Clinic Appointment Scheduling System](https://clinic-appointment-system-7n0efw85g-riya-srivastava-s-projects.vercel.app/)
+- **Live Application:** [Clinic Appointment Scheduling System](https://clinic-appointment-system-7n0efw85g-riya-srivastava-s-projects.vercel.app/)
 - **Backend API:** [Render Backend](https://clinic-appointment-backend-dakw.onrender.com/)
+
 ## 🔑 Demo Login Credentials
 
-The following demo accounts are available for evaluating the application.
+Use the following demo accounts to explore the application.
 
 | Role | Email | Password |
 |---|---|---|
@@ -18,11 +17,12 @@ The following demo accounts are available for evaluating the application.
 | Provider | `provider@test.com` | `Test@12345` |
 
 ### How to Login
-1. Open the [Clinic Appointment Scheduling System](https://clinic-appointment-system-7n0efw85g-riya-srivastava-s-projects.vercel.app/).
+1. Open the [Live Application](https://clinic-appointment-system-7n0efw85g-riya-srivastava-s-projects.vercel.app/).
 2. Enter the credentials for either Frontdesk or Provider.
 3. Click Login to access the respective dashboard.
 
 **Note:** These accounts are provided for demonstration and project evaluation purposes.
+
 ## 🚀 Features
 
 ### Authentication & Role-Based Access
@@ -101,8 +101,8 @@ ClinicAppointmentSystem/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/riasri16/clinic-appointment-system.git
-cd clinic-appointment-system
+git clone https://github.com/riasri16/ClinicAppointmentSystem.git
+cd ClinicAppointmentSystem
 ```
 
 ### 2. Backend Setup
@@ -147,13 +147,13 @@ The frontend will run at:
 
 ## 🔗 API Base URL
 
-For local development:
+**Local Development:**
 
 ```text
 http://localhost:5000/api
 ```
 
-For production:
+**Production:**
 
 ```text
 https://clinic-appointment-backend-dakw.onrender.com/api
@@ -165,7 +165,7 @@ https://clinic-appointment-backend-dakw.onrender.com/api
 - JWT-based authentication protects authorized routes.
 - Role-based middleware restricts access to specific operations.
 - Environment variables are used for sensitive configuration.
-- `.env` files and credentials should never be committed to GitHub.
+- `.env` files and database credentials should never be committed to GitHub.
 
 ## ☁️ Deployment
 
