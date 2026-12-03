@@ -1,0 +1,153 @@
+
+.alerts-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 28px;
+}
+
+.alerts-header h1 {
+    color: #1d354d;
+    margin: 0 0 8px;
+    font-size: 27px;
+}
+
+.alerts-header p {
+    color: #8291a2;
+    margin: 0;
+    font-size: 14px;
+}
+
+.alerts-summary {
+    margin-bottom: 24px;
+}
+
+.alerts-summary .summary-card {
+    max-width: 280px;
+}
+
+.alerts-list-card {
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(35, 65, 90, 0.05);
+}
+
+.alerts-list-card > h2 {
+    color: #233c55;
+    font-size: 19px;
+    margin: 0 0 20px;
+}
+
+.alerts-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.alert-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 18px;
+    border: 1px solid #edf1f5;
+    border-radius: 10px;
+}
+
+.alert-icon {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    color: #347cc4;
+    background: #eaf3fc;
+}
+
+.alert-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.alert-content h3 {
+    color: #233c55;
+    font-size: 15px;
+    margin: 0 0 10px;
+}
+
+.alert-content p {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #718096;
+    font-size: 13px;
+    margin: 6px 0;
+}
+
+.alert-reminder-time {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #8291a2;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.dismiss-alert-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 12px;
+    border: none;
+    border-radius: 7px;
+    color: #187447;
+    background: #e5f6eb;
+    cursor: pointer;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.dismiss-alert-button:hover {
+    background: #d5efdf;
+}
+
+.alerts-empty {
+    padding: 45px 20px;
+    text-align: center;
+    color: #8291a2;
+}
+
+.alerts-empty svg {
+    color: #2c9b68;
+}
+
+.alerts-empty h3 {
+    color: #233c55;
+    margin-bottom: 7px;
+}
+
+.alerts-empty p {
+    font-size: 14px;
+}
+
+@media (max-width: 650px) {
+    .alerts-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .alert-item {
+        flex-wrap: wrap;
+    }
+
+    .dismiss-alert-button {
+        margin-left: 57px;
+    }
+
+    .alerts-list-card {
+        padding: 15px;
+    }
+}
